@@ -1,1 +1,1 @@
-My plan is to create my own bussiness.
+My plan is to create my own business.
